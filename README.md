@@ -28,3 +28,6 @@
 
    ## Week 8
    - [treasure finding](https://youtu.be/zpFX2zSITUQ)
+
+   ## Week 9
+   - [drawPicture](https://youtu.be/t-eRYs8xj6Y)
